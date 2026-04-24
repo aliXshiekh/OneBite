@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "909131590851",
+    "project_id": "returant-app-008",
+    "storage_bucket": "returant-app-008.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:909131590851:android:a6e38d204726a8dc7c4676",
+        "android_client_info": {
+          "package_name": "com.example.onebite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "909131590851-pgjdliv9tkei9cmtrn06co6q9fqgb5v8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.onebite",
+            "certificate_hash": "b6558d7b9d87f90a641160c1416fe9725532eb1a"
+          }
+        },
+        {
+          "client_id": "909131590851-r7r9gh5ec72mavfs7kqi1mba6lv1dglh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzJyMVSAWsLb55npFQuFvcs4UNWGV6s5w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "909131590851-r7r9gh5ec72mavfs7kqi1mba6lv1dglh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "909131590851-can7r1vd6sr2uc2l8jugnnegvmlsi8p4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.onebite"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
