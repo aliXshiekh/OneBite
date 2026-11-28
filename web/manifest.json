@@ -1,12 +1,12 @@
 {
-    "name": "onebite",
-    "short_name": "onebite",
+    "name": "Niwala Console",
+    "short_name": "Niwala",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#F6F7F9",
+    "theme_color": "#E4572E",
+    "description": "Niwala restaurant ordering platform - manage orders, menu, riders and pricing.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {

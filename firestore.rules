@@ -1,0 +1,211 @@
+rules_version = '2';
+
+// OneBite multi-restaurant security rules.
+//
+// Roles (stored in users/{uid}.role):
+//   customer  - default, scoped to the restaurant they order from
+//   rider     - delivers for one restaurant (users/{uid}.restaurantId)
+//   admin     - restaurant owner/manager of one restaurant
+//   platform owner - uid listed in platformAdmins; manages every restaurant
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ------------------------------------------------------------ helpers
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function me() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+
+    function hasUserDoc() {
+      return signedIn() && exists(/databases/$(database)/documents/users/$(request.auth.uid));
+    }
+
+    function isSuper() {
+      return signedIn() && exists(/databases/$(database)/documents/platformAdmins/$(request.auth.uid));
+    }
+
+    function isAdminOf(rid) {
+      return isSuper() || (hasUserDoc() && me().role == 'admin' && me().restaurantId == rid);
+    }
+
+    function isStaff() {
+      return hasUserDoc() && me().role in ['admin', 'rider'];
+    }
+
+    function restaurantOpen(rid) {
+      let r = get(/databases/$(database)/documents/restaurants/$(rid)).data;
+      return r.isActive == true && r.isOpen == true;
+    }
+
+    // ------------------------------------------------------------ platform
+    // The first signed-in user can claim the platform exactly once.
+    match /platform/{doc} {
+      allow read: if false;
+      allow create: if signedIn()
+        && doc == 'config'
+        && request.resource.data.ownerUid == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    match /platformAdmins/{uid} {
+      allow read: if signedIn() && request.auth.uid == uid;
+      allow create: if signedIn()
+        && request.auth.uid == uid
+        && !exists(/databases/$(database)/documents/platform/config);
+      allow update, delete: if false;
+    }
+
+    // ------------------------------------------------------- restaurants
+    // Anyone can look a restaurant up by its code to see its branding.
+    match /restaurantCodes/{code} {
+      allow get: if true;
+      allow list: if isSuper();
+      allow write: if isSuper();
+    }
+
+    match /restaurants/{rid} {
+      allow get: if true;
+      // Public directory: only active restaurants can be listed.
+      allow list: if isSuper() || resource.data.isActive == true;
+      allow create, delete: if isSuper();
+      allow update: if isSuper()
+        || (isAdminOf(rid)
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+              'name', 'tagline', 'logoUrl', 'bannerUrl', 'primaryColor', 'secondaryColor',
+              'currency', 'phone', 'address', 'deliveryFee', 'freeDeliveryAbove',
+              'discountPercent', 'taxPercent', 'minOrder', 'isOpen'
+            ]));
+
+      match /categories/{id} {
+        allow read: if signedIn();
+        allow write: if isAdminOf(rid);
+      }
+
+      match /items/{id} {
+        allow read: if signedIn();
+        allow write: if isAdminOf(rid);
+      }
+
+      // Discount codes: owners manage them; a customer can only look up a code
+      // they already know and bump its redemption counter by one at checkout.
+      match /promos/{code} {
+        allow get: if signedIn();
+        allow list: if isAdminOf(rid);
+        allow create, delete: if isAdminOf(rid);
+        allow update: if isAdminOf(rid)
+          || (signedIn()
+              && resource.data.isActive == true
+              && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['usedCount'])
+              && request.resource.data.usedCount == resource.data.usedCount + 1
+              && (resource.data.usageLimit == 0 || resource.data.usedCount < resource.data.usageLimit));
+      }
+
+      match /orders/{orderId} {
+        allow create: if signedIn()
+          && request.resource.data.userId == request.auth.uid
+          && request.resource.data.status == 'placed'
+          && request.resource.data.riderId == ''
+          && request.resource.data.lines.size() > 0
+          && restaurantOpen(rid);
+
+        allow read: if signedIn()
+          && (resource.data.userId == request.auth.uid
+              || resource.data.riderId == request.auth.uid
+              || isAdminOf(rid));
+
+        allow update: if signedIn()
+          && (
+            isAdminOf(rid)
+            // customer may cancel their own order while it is still new
+            || (resource.data.userId == request.auth.uid
+                && resource.data.status == 'placed'
+                && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+                && request.resource.data.status == 'cancelled')
+            // assigned rider may complete the delivery
+            || (resource.data.riderId == request.auth.uid
+                && resource.data.status == 'outForDelivery'
+                && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+                && request.resource.data.status == 'delivered')
+          );
+
+        allow delete: if false;
+
+        match /messages/{msgId} {
+          function order() {
+            return get(/databases/$(database)/documents/restaurants/$(rid)/orders/$(orderId)).data;
+          }
+          function participant() {
+            return signedIn()
+              && (order().userId == request.auth.uid
+                  || order().riderId == request.auth.uid
+                  || isAdminOf(rid));
+          }
+          allow read: if participant();
+          allow create: if participant() && request.resource.data.senderId == request.auth.uid;
+          allow update, delete: if false;
+        }
+      }
+    }
+
+    // --------------------------------------------------------------- users
+    match /users/{uid} {
+      function selfCustomer() {
+        return request.resource.data.get('role', 'customer') == 'customer'
+          && !('restaurantId' in request.resource.data);
+      }
+
+      // A rider may only claim the role for a number their restaurant registered.
+      function riderProvision() {
+        return request.resource.data.role == 'rider'
+          && request.auth.token.phone_number != null
+          && exists(/databases/$(database)/documents/riderPhones/$(request.auth.token.phone_number))
+          && get(/databases/$(database)/documents/riderPhones/$(request.auth.token.phone_number)).data.restaurantId
+              == request.resource.data.restaurantId
+          && get(/databases/$(database)/documents/riderPhones/$(request.auth.token.phone_number)).data.isActive == true;
+      }
+
+      function privilegesUnchanged() {
+        return request.resource.data.get('role', 'customer') == resource.data.get('role', 'customer')
+          && request.resource.data.get('restaurantId', null) == resource.data.get('restaurantId', null);
+      }
+
+      allow read: if signedIn()
+        && (request.auth.uid == uid
+            || isSuper()
+            || (resource.data.get('restaurantId', null) != null && isAdminOf(resource.data.restaurantId)));
+      allow create: if isSuper()
+        || (signedIn() && request.auth.uid == uid && (selfCustomer() || riderProvision()));
+      allow update: if isSuper()
+        || (signedIn() && request.auth.uid == uid && (privilegesUnchanged() || riderProvision()));
+      allow delete: if isSuper() || (signedIn() && request.auth.uid == uid);
+
+      match /notifications/{id} {
+        allow read, update, delete: if signedIn() && request.auth.uid == uid;
+        allow create: if signedIn() && (request.auth.uid == uid || isSuper() || isStaff());
+      }
+
+      match /favorites/{id} {
+        allow read, write: if signedIn() && request.auth.uid == uid;
+      }
+    }
+
+    // --------------------------------------------------------------- riders
+    // Registered by the restaurant; the rider links their uid after SMS sign-in.
+    match /riderPhones/{phone} {
+      allow read: if signedIn()
+        && (isAdminOf(resource.data.restaurantId)
+            || request.auth.token.phone_number == phone);
+      allow create: if signedIn()
+        && isAdminOf(request.resource.data.restaurantId);
+      allow update: if signedIn()
+        && (isAdminOf(resource.data.restaurantId)
+            || (request.auth.token.phone_number == phone
+                && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['uid'])
+                && request.resource.data.uid == request.auth.uid));
+      allow delete: if signedIn() && isAdminOf(resource.data.restaurantId);
+    }
+  }
+}

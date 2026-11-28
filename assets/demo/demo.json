@@ -1,0 +1,1496 @@
+[
+ {
+  "key": "burgerlab",
+  "name": "Burger Lab",
+  "code": "BURGER",
+  "tagline": "Smashed, stacked & delivered hot",
+  "address": "Main Boulevard, Sahiwal",
+  "phone": "+923001110001",
+  "primary": 4293212469,
+  "secondary": 4294947584,
+  "delivery": 150,
+  "free_above": 2500,
+  "discount": 10,
+  "owner": "owner.burgerlab@demo.niwala.test",
+  "logoUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794770513/niwala_demo_burgerlab_logo.jpg",
+  "bannerUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794770515/niwala_demo_burgerlab_banner.jpg",
+  "cats": [
+   {
+    "name": "Burgers",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783784/niwala_photo_burgerlab_c0_i0.jpg",
+    "items": [
+     {
+      "name": "Classic Beef Burger",
+      "price": 650,
+      "description": "Classic Beef Burger - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783784/niwala_photo_burgerlab_c0_i0.jpg",
+      "prepTime": "25 min",
+      "featured": true,
+      "oldPrice": 780
+     },
+     {
+      "name": "Double Smash Burger",
+      "price": 890,
+      "description": "Double Smash Burger - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783787/niwala_photo_burgerlab_c0_i1.jpg",
+      "prepTime": "20 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Zinger Burger",
+      "price": 580,
+      "description": "Zinger Burger - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783790/niwala_photo_burgerlab_c0_i2.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Mushroom Swiss Burger",
+      "price": 760,
+      "description": "Mushroom Swiss Burger - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783793/niwala_photo_burgerlab_c0_i3.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "BBQ Bacon Burger",
+      "price": 820,
+      "description": "BBQ Bacon Burger - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783795/niwala_photo_burgerlab_c0_i4.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Crispy Chicken Burger",
+      "price": 620,
+      "description": "Crispy Chicken Burger - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783797/niwala_photo_burgerlab_c0_i5.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Cheese Lava Burger",
+      "price": 720,
+      "description": "Cheese Lava Burger - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783800/niwala_photo_burgerlab_c0_i6.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Jalapeno Fire Burger",
+      "price": 690,
+      "description": "Jalapeno Fire Burger - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783803/niwala_photo_burgerlab_c0_i7.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Veggie Delight Burger",
+      "price": 540,
+      "description": "Veggie Delight Burger - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783806/niwala_photo_burgerlab_c0_i8.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Mega Tower Burger",
+      "price": 1050,
+      "description": "Mega Tower Burger - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783809/niwala_photo_burgerlab_c0_i9.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     }
+    ]
+   },
+   {
+    "name": "Pizza",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783812/niwala_photo_burgerlab_c1_i0.jpg",
+    "items": [
+     {
+      "name": "Pepperoni Feast",
+      "price": 1290,
+      "description": "Pepperoni Feast - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783812/niwala_photo_burgerlab_c1_i0.jpg",
+      "prepTime": "15 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Fajita Special",
+      "price": 1190,
+      "description": "Fajita Special - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783815/niwala_photo_burgerlab_c1_i1.jpg",
+      "prepTime": "25 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Chicken Tikka Pizza",
+      "price": 1150,
+      "description": "Chicken Tikka Pizza - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783818/niwala_photo_burgerlab_c1_i2.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "BBQ Chicken Pizza",
+      "price": 1220,
+      "description": "BBQ Chicken Pizza - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783821/niwala_photo_burgerlab_c1_i3.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Margherita",
+      "price": 950,
+      "description": "Margherita - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783823/niwala_photo_burgerlab_c1_i4.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 1140
+     },
+     {
+      "name": "Veggie Supreme",
+      "price": 1050,
+      "description": "Veggie Supreme - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783826/niwala_photo_burgerlab_c1_i5.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Cheese Lover",
+      "price": 1100,
+      "description": "Cheese Lover - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783829/niwala_photo_burgerlab_c1_i6.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Hot & Spicy",
+      "price": 1180,
+      "description": "Hot & Spicy - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783832/niwala_photo_burgerlab_c1_i7.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Malai Boti Pizza",
+      "price": 1250,
+      "description": "Malai Boti Pizza - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783835/niwala_photo_burgerlab_c1_i8.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Crown Crust Pizza",
+      "price": 1490,
+      "description": "Crown Crust Pizza - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783838/niwala_photo_burgerlab_c1_i9.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     }
+    ]
+   },
+   {
+    "name": "Sides",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783841/niwala_photo_burgerlab_c2_i0.jpg",
+    "items": [
+     {
+      "name": "Crispy Fries",
+      "price": 220,
+      "description": "Crispy Fries - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783841/niwala_photo_burgerlab_c2_i0.jpg",
+      "prepTime": "25 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Masala Fries",
+      "price": 250,
+      "description": "Masala Fries - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783843/niwala_photo_burgerlab_c2_i1.jpg",
+      "prepTime": "25 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Cheese Fries",
+      "price": 340,
+      "description": "Cheese Fries - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783845/niwala_photo_burgerlab_c2_i2.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Onion Rings",
+      "price": 280,
+      "description": "Onion Rings - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783848/niwala_photo_burgerlab_c2_i3.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Chicken Nuggets (6)",
+      "price": 420,
+      "description": "Chicken Nuggets (6) - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783851/niwala_photo_burgerlab_c2_i4.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Hot Wings (6)",
+      "price": 480,
+      "description": "Hot Wings (6) - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783854/niwala_photo_burgerlab_c2_i5.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Coleslaw",
+      "price": 150,
+      "description": "Coleslaw - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783857/niwala_photo_burgerlab_c2_i6.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Garlic Bread",
+      "price": 320,
+      "description": "Garlic Bread - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783859/niwala_photo_burgerlab_c2_i7.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 380
+     },
+     {
+      "name": "Mozzarella Sticks",
+      "price": 390,
+      "description": "Mozzarella Sticks - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783862/niwala_photo_burgerlab_c2_i8.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Loaded Fries",
+      "price": 460,
+      "description": "Loaded Fries - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783865/niwala_photo_burgerlab_c2_i9.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     }
+    ]
+   },
+   {
+    "name": "Wraps & Rolls",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783868/niwala_photo_burgerlab_c3_i0.jpg",
+    "items": [
+     {
+      "name": "Zinger Wrap",
+      "price": 480,
+      "description": "Zinger Wrap - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783868/niwala_photo_burgerlab_c3_i0.jpg",
+      "prepTime": "15 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Chicken Tikka Roll",
+      "price": 420,
+      "description": "Chicken Tikka Roll - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783871/niwala_photo_burgerlab_c3_i1.jpg",
+      "prepTime": "10 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Beef Seekh Roll",
+      "price": 450,
+      "description": "Beef Seekh Roll - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783874/niwala_photo_burgerlab_c3_i2.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Paratha Roll",
+      "price": 380,
+      "description": "Paratha Roll - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783877/niwala_photo_burgerlab_c3_i3.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Crunch Wrap",
+      "price": 520,
+      "description": "Crunch Wrap - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783879/niwala_photo_burgerlab_c3_i4.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Falafel Wrap",
+      "price": 400,
+      "description": "Falafel Wrap - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783883/niwala_photo_burgerlab_c3_i5.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Chicken Shawarma",
+      "price": 350,
+      "description": "Chicken Shawarma - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783885/niwala_photo_burgerlab_c3_i6.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Club Sandwich",
+      "price": 560,
+      "description": "Club Sandwich - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783888/niwala_photo_burgerlab_c3_i7.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Grilled Sandwich",
+      "price": 430,
+      "description": "Grilled Sandwich - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783891/niwala_photo_burgerlab_c3_i8.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Philly Steak Wrap",
+      "price": 640,
+      "description": "Philly Steak Wrap - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783893/niwala_photo_burgerlab_c3_i9.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     }
+    ]
+   },
+   {
+    "name": "Drinks & Shakes",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783896/niwala_photo_burgerlab_c4_i0.jpg",
+    "items": [
+     {
+      "name": "Coke 345ml",
+      "price": 120,
+      "description": "Coke 345ml - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783896/niwala_photo_burgerlab_c4_i0.jpg",
+      "prepTime": "15 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Sprite 345ml",
+      "price": 120,
+      "description": "Sprite 345ml - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783899/niwala_photo_burgerlab_c4_i1.jpg",
+      "prepTime": "15 min",
+      "featured": true,
+      "oldPrice": 140
+     },
+     {
+      "name": "Fanta 345ml",
+      "price": 120,
+      "description": "Fanta 345ml - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783901/niwala_photo_burgerlab_c4_i2.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Mineral Water",
+      "price": 80,
+      "description": "Mineral Water - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783903/niwala_photo_burgerlab_c4_i3.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Mint Margarita",
+      "price": 260,
+      "description": "Mint Margarita - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783906/niwala_photo_burgerlab_c4_i4.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Fresh Lemonade",
+      "price": 220,
+      "description": "Fresh Lemonade - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783908/niwala_photo_burgerlab_c4_i5.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Oreo Shake",
+      "price": 380,
+      "description": "Oreo Shake - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783911/niwala_photo_burgerlab_c4_i6.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Chocolate Shake",
+      "price": 380,
+      "description": "Chocolate Shake - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783913/niwala_photo_burgerlab_c4_i7.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Strawberry Shake",
+      "price": 380,
+      "description": "Strawberry Shake - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783916/niwala_photo_burgerlab_c4_i8.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Iced Tea",
+      "price": 240,
+      "description": "Iced Tea - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783918/niwala_photo_burgerlab_c4_i9.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "desidera",
+  "name": "Desi Dera",
+  "code": "DESIDERA",
+  "tagline": "Authentic desi taste, straight from the tandoor",
+  "address": "Railway Road, Okara",
+  "phone": "+923001110002",
+  "primary": 4279992156,
+  "secondary": 4291338827,
+  "delivery": 100,
+  "free_above": 3000,
+  "discount": 5,
+  "owner": "owner.desidera@demo.niwala.test",
+  "logoUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794770867/niwala_demo_desidera_logo.jpg",
+  "bannerUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794770870/niwala_demo_desidera_banner.jpg",
+  "cats": [
+   {
+    "name": "BBQ & Tikka",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783920/niwala_photo_desidera_c0_i0.jpg",
+    "items": [
+     {
+      "name": "Chicken Tikka (2pc)",
+      "price": 520,
+      "description": "Chicken Tikka (2pc) - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783920/niwala_photo_desidera_c0_i0.jpg",
+      "prepTime": "25 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Malai Boti",
+      "price": 560,
+      "description": "Malai Boti - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783923/niwala_photo_desidera_c0_i1.jpg",
+      "prepTime": "25 min",
+      "featured": true,
+      "oldPrice": 670
+     },
+     {
+      "name": "Beef Seekh Kabab",
+      "price": 480,
+      "description": "Beef Seekh Kabab - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783927/niwala_photo_desidera_c0_i2.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 580
+     },
+     {
+      "name": "Chapli Kabab",
+      "price": 450,
+      "description": "Chapli Kabab - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783930/niwala_photo_desidera_c0_i3.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Reshmi Kabab",
+      "price": 540,
+      "description": "Reshmi Kabab - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783933/niwala_photo_desidera_c0_i4.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 650
+     },
+     {
+      "name": "Behari Kabab",
+      "price": 640,
+      "description": "Behari Kabab - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783935/niwala_photo_desidera_c0_i5.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Mutton Chops",
+      "price": 1450,
+      "description": "Mutton Chops - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783938/niwala_photo_desidera_c0_i6.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Fish Tikka",
+      "price": 780,
+      "description": "Fish Tikka - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783940/niwala_photo_desidera_c0_i7.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 940
+     },
+     {
+      "name": "Chicken Leg Piece",
+      "price": 380,
+      "description": "Chicken Leg Piece - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783943/niwala_photo_desidera_c0_i8.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Family BBQ Platter",
+      "price": 1990,
+      "description": "Family BBQ Platter - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783946/niwala_photo_desidera_c0_i9.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 2390
+     }
+    ]
+   },
+   {
+    "name": "Karahi & Curries",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783948/niwala_photo_desidera_c1_i0.jpg",
+    "items": [
+     {
+      "name": "Chicken Karahi (Half)",
+      "price": 1250,
+      "description": "Chicken Karahi (Half) - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783948/niwala_photo_desidera_c1_i0.jpg",
+      "prepTime": "25 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Mutton Karahi (Half)",
+      "price": 1950,
+      "description": "Mutton Karahi (Half) - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783951/niwala_photo_desidera_c1_i1.jpg",
+      "prepTime": "25 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Beef Nihari",
+      "price": 780,
+      "description": "Beef Nihari - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783953/niwala_photo_desidera_c1_i2.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Chicken Handi",
+      "price": 1350,
+      "description": "Chicken Handi - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783956/niwala_photo_desidera_c1_i3.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Daal Mash",
+      "price": 420,
+      "description": "Daal Mash - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783959/niwala_photo_desidera_c1_i4.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Butter Chicken",
+      "price": 980,
+      "description": "Butter Chicken - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783962/niwala_photo_desidera_c1_i5.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Palak Paneer",
+      "price": 620,
+      "description": "Palak Paneer - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783965/niwala_photo_desidera_c1_i6.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Aloo Gosht",
+      "price": 720,
+      "description": "Aloo Gosht - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783968/niwala_photo_desidera_c1_i7.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Chicken Korma",
+      "price": 880,
+      "description": "Chicken Korma - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783970/niwala_photo_desidera_c1_i8.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Special Haleem",
+      "price": 520,
+      "description": "Special Haleem - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783973/niwala_photo_desidera_c1_i9.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     }
+    ]
+   },
+   {
+    "name": "Rice & Biryani",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783975/niwala_photo_desidera_c2_i0.jpg",
+    "items": [
+     {
+      "name": "Chicken Biryani",
+      "price": 420,
+      "description": "Chicken Biryani - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783975/niwala_photo_desidera_c2_i0.jpg",
+      "prepTime": "20 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Beef Biryani",
+      "price": 480,
+      "description": "Beef Biryani - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783978/niwala_photo_desidera_c2_i1.jpg",
+      "prepTime": "20 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Mutton Pulao",
+      "price": 650,
+      "description": "Mutton Pulao - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783981/niwala_photo_desidera_c2_i2.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Chicken Pulao",
+      "price": 400,
+      "description": "Chicken Pulao - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783983/niwala_photo_desidera_c2_i3.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 480
+     },
+     {
+      "name": "Egg Fried Rice",
+      "price": 360,
+      "description": "Egg Fried Rice - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783986/niwala_photo_desidera_c2_i4.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Zarda",
+      "price": 280,
+      "description": "Zarda - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783989/niwala_photo_desidera_c2_i5.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Plain Rice",
+      "price": 200,
+      "description": "Plain Rice - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783991/niwala_photo_desidera_c2_i6.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Vegetable Biryani",
+      "price": 340,
+      "description": "Vegetable Biryani - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794783998/niwala_photo_desidera_c2_i7.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 410
+     },
+     {
+      "name": "Sindhi Biryani",
+      "price": 460,
+      "description": "Sindhi Biryani - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784000/niwala_photo_desidera_c2_i8.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Special Family Biryani",
+      "price": 1350,
+      "description": "Special Family Biryani - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784003/niwala_photo_desidera_c2_i9.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     }
+    ]
+   },
+   {
+    "name": "Naan & Roti",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784006/niwala_photo_desidera_c3_i0.jpg",
+    "items": [
+     {
+      "name": "Plain Naan",
+      "price": 40,
+      "description": "Plain Naan - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784006/niwala_photo_desidera_c3_i0.jpg",
+      "prepTime": "20 min",
+      "featured": true,
+      "oldPrice": 50
+     },
+     {
+      "name": "Garlic Naan",
+      "price": 90,
+      "description": "Garlic Naan - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784008/niwala_photo_desidera_c3_i1.jpg",
+      "prepTime": "15 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Butter Naan",
+      "price": 70,
+      "description": "Butter Naan - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784013/niwala_photo_desidera_c3_i2.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 80
+     },
+     {
+      "name": "Roghni Naan",
+      "price": 80,
+      "description": "Roghni Naan - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784016/niwala_photo_desidera_c3_i3.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Tandoori Roti",
+      "price": 30,
+      "description": "Tandoori Roti - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784018/niwala_photo_desidera_c3_i4.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Plain Paratha",
+      "price": 60,
+      "description": "Plain Paratha - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784021/niwala_photo_desidera_c3_i5.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 70
+     },
+     {
+      "name": "Lacha Paratha",
+      "price": 90,
+      "description": "Lacha Paratha - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784023/niwala_photo_desidera_c3_i6.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 110
+     },
+     {
+      "name": "Kulcha",
+      "price": 70,
+      "description": "Kulcha - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784027/niwala_photo_desidera_c3_i7.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Chapati",
+      "price": 20,
+      "description": "Chapati - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784029/niwala_photo_desidera_c3_i8.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 20
+     },
+     {
+      "name": "Sheermal",
+      "price": 120,
+      "description": "Sheermal - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784032/niwala_photo_desidera_c3_i9.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     }
+    ]
+   },
+   {
+    "name": "Desserts & Drinks",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784035/niwala_photo_desidera_c4_i0.jpg",
+    "items": [
+     {
+      "name": "Kheer",
+      "price": 220,
+      "description": "Kheer - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784035/niwala_photo_desidera_c4_i0.jpg",
+      "prepTime": "10 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Gulab Jamun (2)",
+      "price": 200,
+      "description": "Gulab Jamun (2) - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784038/niwala_photo_desidera_c4_i1.jpg",
+      "prepTime": "10 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Gajar Halwa",
+      "price": 280,
+      "description": "Gajar Halwa - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784040/niwala_photo_desidera_c4_i2.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 340
+     },
+     {
+      "name": "Kulfi",
+      "price": 240,
+      "description": "Kulfi - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784042/niwala_photo_desidera_c4_i3.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Falooda",
+      "price": 360,
+      "description": "Falooda - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784045/niwala_photo_desidera_c4_i4.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Sweet Lassi",
+      "price": 220,
+      "description": "Sweet Lassi - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784049/niwala_photo_desidera_c4_i5.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Salted Lassi",
+      "price": 200,
+      "description": "Salted Lassi - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784051/niwala_photo_desidera_c4_i6.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Doodh Patti Chai",
+      "price": 120,
+      "description": "Doodh Patti Chai - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784054/niwala_photo_desidera_c4_i7.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Rooh Afza",
+      "price": 160,
+      "description": "Rooh Afza - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784056/niwala_photo_desidera_c4_i8.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 190
+     },
+     {
+      "name": "Kashmiri Chai",
+      "price": 180,
+      "description": "Kashmiri Chai - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784059/niwala_photo_desidera_c4_i9.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 220
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "sweetspot",
+  "name": "Sweet Spot Cafe",
+  "code": "SWEET",
+  "tagline": "Coffee, cakes & slow mornings",
+  "address": "Model Town, Faisalabad",
+  "phone": "+923001110003",
+  "primary": 4286470082,
+  "secondary": 4293943954,
+  "delivery": 120,
+  "free_above": 2000,
+  "discount": 15,
+  "owner": "owner.sweetspot@demo.niwala.test",
+  "logoUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794771079/niwala_demo_sweetspot_logo.jpg",
+  "bannerUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794771081/niwala_demo_sweetspot_banner.jpg",
+  "cats": [
+   {
+    "name": "Coffee",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784062/niwala_photo_sweetspot_c0_i0.jpg",
+    "items": [
+     {
+      "name": "Espresso",
+      "price": 250,
+      "description": "Espresso - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784062/niwala_photo_sweetspot_c0_i0.jpg",
+      "prepTime": "25 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Americano",
+      "price": 300,
+      "description": "Americano - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784064/niwala_photo_sweetspot_c0_i1.jpg",
+      "prepTime": "15 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Cappuccino",
+      "price": 380,
+      "description": "Cappuccino - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784066/niwala_photo_sweetspot_c0_i2.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Latte",
+      "price": 400,
+      "description": "Latte - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784070/niwala_photo_sweetspot_c0_i3.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Flat White",
+      "price": 420,
+      "description": "Flat White - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784072/niwala_photo_sweetspot_c0_i4.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Mocha",
+      "price": 450,
+      "description": "Mocha - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784074/niwala_photo_sweetspot_c0_i5.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Caramel Macchiato",
+      "price": 480,
+      "description": "Caramel Macchiato - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784077/niwala_photo_sweetspot_c0_i6.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Hazelnut Latte",
+      "price": 470,
+      "description": "Hazelnut Latte - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784079/niwala_photo_sweetspot_c0_i7.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Cold Brew",
+      "price": 420,
+      "description": "Cold Brew - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784082/niwala_photo_sweetspot_c0_i8.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 500
+     },
+     {
+      "name": "Affogato",
+      "price": 520,
+      "description": "Affogato - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784084/niwala_photo_sweetspot_c0_i9.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     }
+    ]
+   },
+   {
+    "name": "Shakes & Smoothies",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784086/niwala_photo_sweetspot_c1_i0.jpg",
+    "items": [
+     {
+      "name": "Oreo Shake",
+      "price": 420,
+      "description": "Oreo Shake - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784086/niwala_photo_sweetspot_c1_i0.jpg",
+      "prepTime": "15 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Nutella Shake",
+      "price": 480,
+      "description": "Nutella Shake - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784088/niwala_photo_sweetspot_c1_i1.jpg",
+      "prepTime": "20 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Mango Smoothie",
+      "price": 390,
+      "description": "Mango Smoothie - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784090/niwala_photo_sweetspot_c1_i2.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 470
+     },
+     {
+      "name": "Strawberry Smoothie",
+      "price": 390,
+      "description": "Strawberry Smoothie - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784092/niwala_photo_sweetspot_c1_i3.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Banana Shake",
+      "price": 340,
+      "description": "Banana Shake - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784095/niwala_photo_sweetspot_c1_i4.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Kitkat Shake",
+      "price": 450,
+      "description": "Kitkat Shake - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784097/niwala_photo_sweetspot_c1_i5.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Berry Blast",
+      "price": 430,
+      "description": "Berry Blast - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784099/niwala_photo_sweetspot_c1_i6.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 520
+     },
+     {
+      "name": "Peanut Butter Shake",
+      "price": 460,
+      "description": "Peanut Butter Shake - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784102/niwala_photo_sweetspot_c1_i7.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Green Detox",
+      "price": 380,
+      "description": "Green Detox - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784104/niwala_photo_sweetspot_c1_i8.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 460
+     },
+     {
+      "name": "Cookies & Cream",
+      "price": 440,
+      "description": "Cookies & Cream - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784107/niwala_photo_sweetspot_c1_i9.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 530
+     }
+    ]
+   },
+   {
+    "name": "Cakes & Pastries",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784109/niwala_photo_sweetspot_c2_i0.jpg",
+    "items": [
+     {
+      "name": "Chocolate Fudge Slice",
+      "price": 450,
+      "description": "Chocolate Fudge Slice - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784109/niwala_photo_sweetspot_c2_i0.jpg",
+      "prepTime": "15 min",
+      "featured": true,
+      "oldPrice": 540
+     },
+     {
+      "name": "Red Velvet Slice",
+      "price": 480,
+      "description": "Red Velvet Slice - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784111/niwala_photo_sweetspot_c2_i1.jpg",
+      "prepTime": "25 min",
+      "featured": true,
+      "oldPrice": 580
+     },
+     {
+      "name": "New York Cheesecake",
+      "price": 520,
+      "description": "New York Cheesecake - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784113/niwala_photo_sweetspot_c2_i2.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Tiramisu",
+      "price": 500,
+      "description": "Tiramisu - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784116/niwala_photo_sweetspot_c2_i3.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Walnut Brownie",
+      "price": 320,
+      "description": "Walnut Brownie - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784119/niwala_photo_sweetspot_c2_i4.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 380
+     },
+     {
+      "name": "Cinnamon Roll",
+      "price": 280,
+      "description": "Cinnamon Roll - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784122/niwala_photo_sweetspot_c2_i5.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 340
+     },
+     {
+      "name": "Butter Croissant",
+      "price": 260,
+      "description": "Butter Croissant - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784124/niwala_photo_sweetspot_c2_i6.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Glazed Donut",
+      "price": 180,
+      "description": "Glazed Donut - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784127/niwala_photo_sweetspot_c2_i7.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Macarons (4)",
+      "price": 560,
+      "description": "Macarons (4) - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784130/niwala_photo_sweetspot_c2_i8.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Blueberry Muffin",
+      "price": 240,
+      "description": "Blueberry Muffin - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784133/niwala_photo_sweetspot_c2_i9.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 0
+     }
+    ]
+   },
+   {
+    "name": "Breakfast",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784137/niwala_photo_sweetspot_c3_i0.jpg",
+    "items": [
+     {
+      "name": "Fluffy Pancakes",
+      "price": 620,
+      "description": "Fluffy Pancakes - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784137/niwala_photo_sweetspot_c3_i0.jpg",
+      "prepTime": "15 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Belgian Waffles",
+      "price": 680,
+      "description": "Belgian Waffles - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784139/niwala_photo_sweetspot_c3_i1.jpg",
+      "prepTime": "15 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "French Toast",
+      "price": 560,
+      "description": "French Toast - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784142/niwala_photo_sweetspot_c3_i2.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Eggs Benedict",
+      "price": 720,
+      "description": "Eggs Benedict - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784144/niwala_photo_sweetspot_c3_i3.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Cheese Omelette",
+      "price": 420,
+      "description": "Cheese Omelette - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784147/niwala_photo_sweetspot_c3_i4.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Avocado Toast",
+      "price": 640,
+      "description": "Avocado Toast - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784149/niwala_photo_sweetspot_c3_i5.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Granola Bowl",
+      "price": 540,
+      "description": "Granola Bowl - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784152/niwala_photo_sweetspot_c3_i6.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Paratha Combo",
+      "price": 450,
+      "description": "Paratha Combo - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784155/niwala_photo_sweetspot_c3_i7.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Halwa Puri",
+      "price": 480,
+      "description": "Halwa Puri - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784158/niwala_photo_sweetspot_c3_i8.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Full Breakfast Platter",
+      "price": 990,
+      "description": "Full Breakfast Platter - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784162/niwala_photo_sweetspot_c3_i9.jpg",
+      "prepTime": "20 min",
+      "featured": false,
+      "oldPrice": 1190
+     }
+    ]
+   },
+   {
+    "name": "Sandwiches & Pasta",
+    "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784165/niwala_photo_sweetspot_c4_i0.jpg",
+    "items": [
+     {
+      "name": "Club Sandwich",
+      "price": 620,
+      "description": "Club Sandwich - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784165/niwala_photo_sweetspot_c4_i0.jpg",
+      "prepTime": "10 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Grilled Chicken Panini",
+      "price": 680,
+      "description": "Grilled Chicken Panini - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784167/niwala_photo_sweetspot_c4_i1.jpg",
+      "prepTime": "25 min",
+      "featured": true,
+      "oldPrice": 0
+     },
+     {
+      "name": "Tuna Sandwich",
+      "price": 560,
+      "description": "Tuna Sandwich - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784170/niwala_photo_sweetspot_c4_i2.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Caesar Salad",
+      "price": 590,
+      "description": "Caesar Salad - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784173/niwala_photo_sweetspot_c4_i3.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Greek Salad",
+      "price": 540,
+      "description": "Greek Salad - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784176/niwala_photo_sweetspot_c4_i4.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Chicken Alfredo Pasta",
+      "price": 780,
+      "description": "Chicken Alfredo Pasta - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784178/niwala_photo_sweetspot_c4_i5.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 940
+     },
+     {
+      "name": "Penne Arrabbiata",
+      "price": 690,
+      "description": "Penne Arrabbiata - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784180/niwala_photo_sweetspot_c4_i6.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Creamy Mushroom Soup",
+      "price": 390,
+      "description": "Creamy Mushroom Soup - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784183/niwala_photo_sweetspot_c4_i7.jpg",
+      "prepTime": "15 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Mac & Cheese",
+      "price": 640,
+      "description": "Mac & Cheese - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784186/niwala_photo_sweetspot_c4_i8.jpg",
+      "prepTime": "10 min",
+      "featured": false,
+      "oldPrice": 0
+     },
+     {
+      "name": "Lasagna",
+      "price": 820,
+      "description": "Lasagna - freshly prepared to order with quality ingredients.",
+      "imageUrl": "https://res.cloudinary.com/du2kfmufk/image/upload/v1794784189/niwala_photo_sweetspot_c4_i9.jpg",
+      "prepTime": "25 min",
+      "featured": false,
+      "oldPrice": 0
+     }
+    ]
+   }
+  ]
+ }
+]

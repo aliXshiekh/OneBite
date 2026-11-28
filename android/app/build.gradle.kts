@@ -25,7 +25,10 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.onebite"
+        // White-label builds override these through environment variables
+        // (set by tools/build_client.ps1). Defaults build the shared OneBite app.
+        applicationId = System.getenv("APP_ID") ?: "com.example.onebite"
+        manifestPlaceholders["appName"] = System.getenv("APP_NAME") ?: "Niwala"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

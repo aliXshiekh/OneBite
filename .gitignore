@@ -127,4 +127,4 @@ app.*.symbols
 
 # Google Cloud service account key (PRIVATE - never commit)
 assets/service_account.json
-service_account.json
+service_account.json.firebase/
